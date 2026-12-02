@@ -1,0 +1,4 @@
+import type {Metadata} from 'next';
+import './globals.css';
+export const metadata:Metadata={title:'Recruiting Research — исследование найма',description:'Помогите понять, как устроен найм. Исследование опыта HR и руководителей.',robots:{index:false,follow:false},icons:{icon:'/favicon.svg'}};
+export default function Layout({children}:{children:React.ReactNode}){return <html lang="ru"><body><header className="header"><a className="brand" href="/"><span className="logo" aria-hidden="true">r.</span> recruiting<span className="brand-light">research</span></a><span className="header-label">Исследование процессов найма</span><a className="author-link" href="/dashboard">Для автора</a></header>{children}<footer>Recruiting Research<span>Не указывайте персональные данные кандидатов</span></footer></body></html>}
